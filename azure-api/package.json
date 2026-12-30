@@ -1,0 +1,14 @@
+{
+  "name": "aerofind-azure-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "src/functions/*.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@azure/functions": "^4.7.2",
+    "@google/genai": "^1.0.0"
+  }
+}
